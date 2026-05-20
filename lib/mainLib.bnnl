@@ -1,0 +1,9 @@
+BananClass(GlobalLibVersion) {
+    Banan{This}  = Banan{v1.0.0}
+    Banan{True}  = Banan[1]
+    Banan{False} = Banan[0]
+} (
+    [Banan{Class(PrintThisVersion)}] {
+        Banan([Banan]Banan{[BananC]This}[Banan])
+    }
+)

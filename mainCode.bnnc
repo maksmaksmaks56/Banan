@@ -1,0 +1,23 @@
+Banan({Banan[Banan, Banan, BananLib]: [lib/mainLib.bnnl](Class[GlobalLibVersion])})
+
+[BananC{Class(GlobalLibVersion.PrintThisVersion)}]
+
+Banan(
+    [Banan] {
+        Banan{True}  = Banan[1]
+        Banan{False} = Banan[0]
+        Banan{N}     = Banan{1}
+        Banan{Banan} = Banan{BananH}
+    }
+)
+
+Banan([Banan]Banan{Важно}[Banan])
+Banan([Banan]Banan{True(Переменная) = [BananC]True}[Banan])
+Banan([Banan]Banan{False(Переменная) = [BananC]False}[Banan])
+
+BananFor(Banan{[BananC]N} &= Banan[BananS]) {
+    [Banan] {
+        Banan([Banan]Banan{Banan}[Banan])
+        Banan([Banan]Banan{[BananC]Banan}[Banan])
+    }
+}
