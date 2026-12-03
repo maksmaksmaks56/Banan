@@ -11,8 +11,8 @@ Banan(
     }&
     [Banan] +{
         Banan{Важно}$
-        Banan{True(Переменная) = [BananC]True}$
-        Banan{False(Переменная) = [BananC]False}$
+        Banan{True(Переменная) = [Banan<Banan>]True}$
+        Banan{False(Переменная) = [Banan<Banan>]False}$
     }+
 )
 
@@ -20,8 +20,8 @@ Banan(
     [Banan] +{
         Banan{№2}$
         Banan{Важно}$
-        Banan{True(Переменная) = [BananC]True}$
-        Banan{False(Переменная) = [BananC]False}$
+        Banan{True(Переменная) = [Banan<Banan>]True}$
+        Banan{False(Переменная) = [Banan<Banan>]False}$
     }+
 )
 
