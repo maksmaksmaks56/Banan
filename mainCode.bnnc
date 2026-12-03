@@ -1,23 +1,37 @@
-Banan({Banan[Banan, Banan, BananLib]: [lib/mainLib.bnnl](Class[GlobalLibVersion])})
+Banan({Banan[Banan, Banan, (Banan<Banan{1}>)]: [lib/mainLib.bnnl](Class[GlobalLibVersion])})
 
-[BananC{Class(GlobalLibVersion.PrintThisVersion)}]
+[Banan<Banan{1}(GlobalLibVersion.PrintThisVersion)>]
 
 Banan(
-    [Banan] {
-        Banan{True}  = Banan[1]
-        Banan{False} = Banan[0]
-        Banan{N}     = Banan{1}
-        Banan{Banan} = Banan{BananH}
-    }
+    [Banan] &{
+        Banan{True}  = Banan[1]#$
+        Banan{False} = Banan[0]#$
+        Banan{N}     = Banan{1}#$
+        Banan{Banan} = Banan{BananH}#$
+    }&
+    [Banan] +{
+        Banan{Важно}$
+        Banan{True(Переменная) = [BananC]True}$
+        Banan{False(Переменная) = [BananC]False}$
+    }+
 )
 
-Banan([Banan]Banan{Важно}[Banan])
-Banan([Banan]Banan{True(Переменная) = [BananC]True}[Banan])
-Banan([Banan]Banan{False(Переменная) = [BananC]False}[Banan])
+Banan(
+    [Banan] +{
+        Banan{№2}$
+        Banan{Важно}$
+        Banan{True(Переменная) = [BananC]True}$
+        Banan{False(Переменная) = [BananC]False}$
+    }+
+)
 
-BananFor(Banan{[BananC]N} &= Banan[BananS]) {
-    [Banan] {
-        Banan([Banan]Banan{Banan}[Banan])
-        Banan([Banan]Banan{[BananC]Banan}[Banan])
-    }
-}
+Banan[$$<Banan{Banan}>$$](Banan{[Banan<Banan>]N} &= Banan[Banan<Banan{3.14}>]) #@{
+    [Banan] @{
+        Banan(
+            [Banan] +{
+                Banan{Banan}$
+                Banan{[Banan<Banan>]Banan}$
+            }+
+        )
+    }@
+}@#
